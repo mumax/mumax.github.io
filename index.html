@@ -125,21 +125,1961 @@ run(10e-9)
 
 
 
-	<div style="width:min(70%, 900px);">
+	<div style="width:80%;">
 
 		<h2>GPU/driver requirements</h2>
 		<p>mumax<sup>3</sup> is cross-platform and runs on Linux, Windows and Mac platforms. You need an NVIDIA GPU with compute capability 5.0 or higher, as listed <a href="http://developer.nvidia.com/cuda-gpus">here</a>.
 			You also need to use NVIDIA's proprietary graphics driver, which may already be installed on your system. The benchmark below may guide your GPU choice.</p>
 		<figure>
-			<embed type="image/svg+xml" src="gpus.svg" width=900 />
+			<div id="gpu-benchmark">
+				<p id="gpu-benchmark-status" role="status">Loading GPU benchmark data...</p>
+				<script id="gpu-benchmark-data" type="application/json">[
+  {
+    "name": "940MX",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 26580353.657595888,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "A100 (40GB)",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 951499839.0683259,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "A100 (80GB)",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 1366867640.0345526,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "A100 80GB PCIe",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 8003205.659016701,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 30202854.641683243,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 121251375.77092016,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 406676542.1336624,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 998111407.393283,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 1443998120.4734852,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 1343390451.8538623,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 1425816683.5904405,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "A100-SXM4-40GB",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 6473303.7721142145,
+        "stdDev": 1702224.5966231548,
+        "samples": 3
+      },
+      {
+        "cells": 4096,
+        "throughput": 22857776.33160491,
+        "stdDev": 6637807.219653739,
+        "samples": 3
+      },
+      {
+        "cells": 16384,
+        "throughput": 89343425.28890453,
+        "stdDev": 24607658.042023886,
+        "samples": 3
+      },
+      {
+        "cells": 65536,
+        "throughput": 298708392.8468139,
+        "stdDev": 99723166.61655891,
+        "samples": 3
+      },
+      {
+        "cells": 262144,
+        "throughput": 714437165.6501399,
+        "stdDev": 94403122.7929984,
+        "samples": 3
+      },
+      {
+        "cells": 1048576,
+        "throughput": 1027988534.2573181,
+        "stdDev": 151427000.91691887,
+        "samples": 3
+      },
+      {
+        "cells": 4194304,
+        "throughput": 1091522380.7560368,
+        "stdDev": 97914830.98111139,
+        "samples": 3
+      },
+      {
+        "cells": 16777216,
+        "throughput": 1176583118.4576404,
+        "stdDev": 65462967.758900546,
+        "samples": 3
+      },
+      {
+        "cells": 67108864,
+        "throughput": 1121228460.5989773,
+        "stdDev": 126068392.84507322,
+        "samples": 3
+      }
+    ]
+  },
+  {
+    "name": "A100-SXM4-80GB",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 7015991.561899836,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 28354029.54820768,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 114107151.23947361,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 390060759.5102456,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 972671443.9909866,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 1450087782.7259655,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 1379512780.2842062,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 1481672546.4465985,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 1456254450.160325,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "A40",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 10473235.972176552,
+        "stdDev": 964411.7476708173,
+        "samples": 2
+      },
+      {
+        "cells": 4096,
+        "throughput": 38651142.099652454,
+        "stdDev": 2699906.646923347,
+        "samples": 2
+      },
+      {
+        "cells": 16384,
+        "throughput": 148389355.8470306,
+        "stdDev": 25529690.801089704,
+        "samples": 2
+      },
+      {
+        "cells": 65536,
+        "throughput": 473623201.9673456,
+        "stdDev": 49195584.81130417,
+        "samples": 2
+      },
+      {
+        "cells": 262144,
+        "throughput": 709472091.5934672,
+        "stdDev": 119605296.02809139,
+        "samples": 2
+      },
+      {
+        "cells": 1048576,
+        "throughput": 520326543.39839196,
+        "stdDev": 102283636.04742192,
+        "samples": 2
+      },
+      {
+        "cells": 4194304,
+        "throughput": 512763936.42147446,
+        "stdDev": 87454484.02166316,
+        "samples": 2
+      },
+      {
+        "cells": 16777216,
+        "throughput": 499427169.2409612,
+        "stdDev": 64572700.54124755,
+        "samples": 2
+      },
+      {
+        "cells": 67108864,
+        "throughput": 494551064.3962219,
+        "stdDev": 56397841.66407197,
+        "samples": 2
+      }
+    ]
+  },
+  {
+    "name": "GTX 1050 (mobile)",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 72606939.91786541,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX 1050Ti (mobile)",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 81913014.45972674,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX 1060",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 128016376.02062301,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX 1060 (mobile)",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 128269895.8240901,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX 1070",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 170297444.1584964,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX 1080",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 189681878.97582138,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX 1080 Ti",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 275162541.49838316,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX 1650 (mobile)",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 97541378.44792007,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX 1660",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 164112388.77464202,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX 1660 Ti",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 247449227.6179104,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX 860M",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 55278401.60261479,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX 970",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 120587838.2259874,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX 980",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 132222699.84079185,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX 980 Ti",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 199617446.89897743,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX TITAN X (Pascal)",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 274777586.4824991,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "GTX TITAN Xp",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 341375130.1174529,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "H100",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 8547115.557169268,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 35668567.945312835,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 142718391.63062558,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 504930966.469428,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 1221188560.6741729,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 2039338784.7899885,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 1964733465.0036206,
+        "stdDev": 21657687.583633672,
+        "samples": 2
+      },
+      {
+        "cells": 16777216,
+        "throughput": 1853824960.602445,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 1532930209.949436,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "H200",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 9040833.755577352,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 34734839.442529574,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 127614241.09191804,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 465893968.17452824,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 1209005073.2794218,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 1991489312.5645454,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 2284959915.170514,
+        "stdDev": 405084099.6189112,
+        "samples": 2
+      },
+      {
+        "cells": 16777216,
+        "throughput": 2162446999.2942815,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 2054457496.9724174,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "L4",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 8068352.815831495,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 29923774.00741797,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 131441861.62559102,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 444393678.0361157,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 850521173.1166539,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 628349177.4711422,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 249699044.56472227,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 235126182.44058618,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 230948064.14529583,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "L40S",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 5890454.854423649,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 25964322.447345305,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 114994079.74204941,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 488651086.71293825,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 1570938547.750179,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 2056489022.0030434,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 891357295.0211277,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 638208430.7558764,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "MX150",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 34971769.55517716,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "MX250",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 34870614.414186165,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "Quadro M5000",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 142124669.10080725,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "Quadro P5000",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 204458380.79431638,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 2000 Ada",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 204088070.8528955,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 2050 (mobile)",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 84901113.56520656,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 2060",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 284681729.7049518,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 2060 SUPER",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 371516345.5786957,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 2070",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 297766652.8431264,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 2080",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 379825225.0152153,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 2080 SUPER",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 424470697.711722,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 2080 Ti",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 4590858.869219903,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 18806971.757286754,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 84098148.34961618,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 312426502.4113824,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 510282823.5502928,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 502279256.85982484,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 458440127.8272299,
+        "stdDev": 42507149.19287234,
+        "samples": 2
+      },
+      {
+        "cells": 16777216,
+        "throughput": 497572457.7708275,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 409881735.2402998,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 2080 Ti OC",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 507194082.53287315,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 3050 Ti",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 3871653.184567076,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 15543058.36995211,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 55773040.76088806,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 173130622.00324938,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 198094575.9836473,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 211807968.6340891,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 206349769.3886217,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 172886026.6660253,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 3060 Ti",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 435337672.28392416,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 3070 Ti Lite Hash Rate",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 547023778.3548311,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 3080",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 687872396.290744,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 3080 (12Gb)",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 755765242.8864068,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 3080 (mobile)",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 3402609.442573489,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 15377337.948536975,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 62026068.81774164,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 210721267.62012553,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 419081724.00562733,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 450832410.20067143,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 404578771.96099365,
+        "stdDev": 5309015.028041986,
+        "samples": 2
+      },
+      {
+        "cells": 16777216,
+        "throughput": 362324886.43317014,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 20890217.06716353,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 3080 Ti",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 11096522.84388276,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 36751936.36316081,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 161241044.2896692,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 489913219.36661285,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 828331579.0987079,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 803307071.6542407,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 785326749.7838645,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 687486567.9692343,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 790772139.2485352,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 3090",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 835925131.2500654,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 4050 (mobile)",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 3790297.3569708713,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 10890445.468673352,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 49465387.96545514,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 172661491.42370117,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 410646506.95757467,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 298432326.37392724,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 175971373.7058792,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 175945199.8531673,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 17664217.10611468,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 4060 Ti",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 12549820.889299426,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 49635510.42688054,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 191863012.8067156,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 522649806.4466735,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 820465439.7430787,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 572823017.9213716,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 299889449.05569583,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 238633949.26247236,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 4070",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 498751754.3189467,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 4070 SUPER",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 7588631.266961638,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 38832959.58821894,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 144947621.26081872,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 498974865.36697125,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 949053607.3515162,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 1012149938.3004912,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 452171876.1629591,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 423222138.50191784,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 417581102.5866327,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 4090",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 1227981305.8227684,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 5070 Ti",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 775916010.3122382,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX 5080",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 4331973.584520313,
+        "stdDev": 671810.3488490203,
+        "samples": 2
+      },
+      {
+        "cells": 4096,
+        "throughput": 17187418.03106397,
+        "stdDev": 2588947.2346352455,
+        "samples": 2
+      },
+      {
+        "cells": 16384,
+        "throughput": 68838252.50391227,
+        "stdDev": 11542566.990369363,
+        "samples": 2
+      },
+      {
+        "cells": 65536,
+        "throughput": 267157323.63979644,
+        "stdDev": 34042554.38387214,
+        "samples": 2
+      },
+      {
+        "cells": 262144,
+        "throughput": 944279843.7963346,
+        "stdDev": 3700331.947576085,
+        "samples": 2
+      },
+      {
+        "cells": 1048576,
+        "throughput": 1601712406.1791022,
+        "stdDev": 45275875.39615616,
+        "samples": 2
+      },
+      {
+        "cells": 4194304,
+        "throughput": 932198006.5352219,
+        "stdDev": 23970211.425856944,
+        "samples": 3
+      },
+      {
+        "cells": 16777216,
+        "throughput": 844793983.3477159,
+        "stdDev": 35507925.75726968,
+        "samples": 2
+      },
+      {
+        "cells": 67108864,
+        "throughput": 836025511.1318142,
+        "stdDev": 31142404.192582585,
+        "samples": 2
+      }
+    ]
+  },
+  {
+    "name": "RTX 5090",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 3989426.4615072943,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 12645253.707751393,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 59777621.70149499,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 248134335.42206994,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 1011619515.8470746,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 854999078.6085521,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 1917053016.568692,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 1440189676.4701085,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 1142452247.2497818,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX A400",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 4690062.015077816,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 16471066.055167615,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 55801343.94594245,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 91625935.32944849,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 96085335.55405562,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 90936519.28906931,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 76205963.72190422,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 55217394.55406311,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 16992970.106144,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX A4000 (ECC On)",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 323025741.6451932,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX A6000 (ECC Off)",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 707833880.5905465,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX A6000 (ECC On)",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 558147196.6505249,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "RTX PRO 4500",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 13462021.848440772,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 54566795.13265786,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 217605975.66409734,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 838383846.7831004,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 1755790448.4621847,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 1905069673.3954356,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 853002412.2345464,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 751838116.2812997,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 739759467.9412707,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "Tesla M40",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 197478760.4705023,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "Tesla P100",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 362009636.42011607,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "Tesla P100 SXM2",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 398799171.7041427,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "Tesla P100-PCIE-16GB",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 5896551.340909749,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 21329261.332947087,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 87090062.36156632,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 240700157.73911095,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 322587911.5095079,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 378161230.7582584,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 405579563.8493606,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 414759183.355556,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 400750621.97707623,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "Tesla P4",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 5209217.884008065,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 18284746.989947185,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 56923096.11195867,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 128850498.8572422,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 116879635.72650263,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 115874425.80744705,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 119077142.84797567,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 120005888.93367726,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "Tesla P40",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 239448694.12188095,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "Tesla T4",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 6418932.038272004,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 22897547.701151337,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 85769657.4289001,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 180129735.4075152,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 227322610.0654781,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 238608979.8437562,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 198744228.77070928,
+        "stdDev": 11839919.685577972,
+        "samples": 2
+      },
+      {
+        "cells": 16777216,
+        "throughput": 166093763.23898414,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 203801532.3675067,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "Tesla V100-SXM2-16GB",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 6820963.658951418,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4096,
+        "throughput": 29942339.06687215,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16384,
+        "throughput": 112882727.495832,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 65536,
+        "throughput": 319918395.8154424,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 262144,
+        "throughput": 685446303.1523447,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 1048576,
+        "throughput": 686589297.4916612,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 4194304,
+        "throughput": 732491672.394679,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 16777216,
+        "throughput": 744791217.8868011,
+        "stdDev": 0,
+        "samples": 1
+      },
+      {
+        "cells": 67108864,
+        "throughput": 747839507.1462775,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "Tesla V100-SXM2-32GB",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 611882127.0070031,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  },
+  {
+    "name": "TITAN RTX",
+    "benchmarks": [
+      {
+        "cells": 1024,
+        "throughput": 8592735.76589094,
+        "stdDev": 2629683.7754686177,
+        "samples": 4
+      },
+      {
+        "cells": 4096,
+        "throughput": 34143095.67357702,
+        "stdDev": 501818.07977342507,
+        "samples": 4
+      },
+      {
+        "cells": 16384,
+        "throughput": 123806086.73380876,
+        "stdDev": 29248845.226462796,
+        "samples": 4
+      },
+      {
+        "cells": 65536,
+        "throughput": 336630764.90454364,
+        "stdDev": 7045649.642716462,
+        "samples": 4
+      },
+      {
+        "cells": 262144,
+        "throughput": 647836382.6330248,
+        "stdDev": 7892495.446650965,
+        "samples": 4
+      },
+      {
+        "cells": 1048576,
+        "throughput": 578516154.2554531,
+        "stdDev": 8652594.815059552,
+        "samples": 4
+      },
+      {
+        "cells": 4194304,
+        "throughput": 547244024.8776335,
+        "stdDev": 10235213.847769203,
+        "samples": 5
+      },
+      {
+        "cells": 16777216,
+        "throughput": 556773107.8479112,
+        "stdDev": 1346404.8166477233,
+        "samples": 4
+      },
+      {
+        "cells": 67108864,
+        "throughput": 518588378.40016305,
+        "stdDev": 1094743.3850619036,
+        "samples": 4
+      }
+    ]
+  },
+  {
+    "name": "TITAN V",
+    "benchmarks": [
+      {
+        "cells": 4194304,
+        "throughput": 468778923.1921795,
+        "stdDev": 0,
+        "samples": 1
+      }
+    ]
+  }
+]
+</script>
+				<div class="gpu-benchmark-controls">
+					<div class="gpu-slider-row">
+						<div id="gpu-size-control">
+							<output id="gpu-size-label" for="gpu-size"></output>
+							<input id="gpu-size" class="pure-slider" type="range" min="0" max="0" value="0" step="1" aria-label="System size">
+						</div>
+						<button id="compare-gpus" class="pure-button" type="button" disabled>Compare selected</button>
+					</div>
+				</div>
+				<div id="gpu-size-view" class="gpu-chart">
+					<canvas id="gpu-size-chart" aria-label="GPU performance at selected system size"></canvas>
+				</div>
+				<div id="gpu-comparison-view" class="gpu-chart" hidden>
+					<canvas id="gpu-comparison-chart" aria-label="GPU performance as a function of system size"></canvas>
+				</div>
+				<noscript>This interactive GPU benchmark requires JavaScript.</noscript>
+			</div>
 			<figcaption>
-				mumax<sup>3</sup> GPU perfomance for 2D simulations containing 4 million cells. <br>
+				mumax<sup>3</sup> performance for 2D simulations. <br>
+				Click or drag over bars to select or deselect GPUs.
+				Choose "Compare selected" to view their performance across system sizes.
+				Error bars and shaded bands show one standard deviation where repeated measurements are available. <br>
 				We gratefully acknowledge <a href="https://www.vscentrum.be/">Vlaams Supercomputer Centrum (VSC)</a> (A100,H200) and <a href="https://www.ugent.be/hpc/en">Ghent University HPC</a> (A100,V100,H100) for providing computational resources used in these benchmarks.
 			</figcaption>
 		</figure>
 
 	</div>
 
+	<script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+	<script defer src="gpus.js"></script>
 
 
 	<hr />
